@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-REQUIRED_FIELDS = ['tibetan', 'english', 'definition', 'examples', 'frequency_tier', 'syllables']
+REQUIRED_FIELDS = ['tibetan', 'english', 'definition_tibetan', 'definition_english', 'examples', 'frequency_tier', 'syllables']
 VALID_TIERS = [1, 2, 3]
 
 def validate_word(word, index):
