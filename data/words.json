@@ -1,0 +1,42 @@
+[
+  {
+    "tibetan": "བོད་པ",
+    "english": "Tibetan person",
+    "definition": "A person from Tibet or of Tibetan ethnicity",
+    "examples": ["ཁོང་ནི་བོད་པ་ཞིག་རེད།", "བོད་པ་ཚོ་གླེང་སྟེགས་དང་ལོ་རིས་ལ་དཔེ་འཛིན་ཆེ།"],
+    "frequency_tier": 1,
+    "syllables": ["བོ", "ད", "་", "པ"]
+  },
+  {
+    "tibetan": "གངས་རི",
+    "english": "snow mountain",
+    "definition": "A mountain peak covered with snow and ice, typical of the Himalayan region",
+    "examples": ["གངས་རི་དེ་གླིང་ཞེང་གི་མཐོ་ཆེན་པོ་ཡིན།"],
+    "frequency_tier": 1,
+    "syllables": ["ག", "ང", "ས", "་", "རི"]
+  },
+  {
+    "tibetan": "ལེགས་པོ",
+    "english": "good",
+    "definition": "Having positive qualities; well or in good condition",
+    "examples": ["ཁོའི་སྐུ་གཟུགས་ལེགས་པོ་ཡིན།"],
+    "frequency_tier": 1,
+    "syllables": ["ལེ", "གས", "་", "པོ"]
+  },
+  {
+    "tibetan": "མི",
+    "english": "person",
+    "definition": "A human being; an individual human",
+    "examples": ["མི་དེ་ཆེ་དང་དུ་ངེས་མེད།"],
+    "frequency_tier": 1,
+    "syllables": ["མི"]
+  },
+  {
+    "tibetan": "ཚོ",
+    "english": "plural marker / group",
+    "definition": "A suffix indicating plural or a collective group of people",
+    "examples": ["སྐུ་མགོན་གི་སྐེས་མཆེད་ཚོ་།"],
+    "frequency_tier": 1,
+    "syllables": ["ཚོ"]
+  }
+]
